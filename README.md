@@ -332,8 +332,18 @@ Production configuration uses environment variables for database credentials, JW
 
 ---
 
-<p align="center">
-  **REX Storefront — Order & Inventory Management System**
-  
-                        Built with Java, Spring Boot and a focus on reliable transactional systems.
-</p>
+<div align="center">
+
+  <h2>REX Storefront</h2>
+  <p><strong>Order & Inventory Management System</strong></p>
+
+  <p>
+    A full-stack e-commerce application built with Java and Spring Boot,
+    featuring reliable order processing and inventory management.
+  </p>
+
+  <br/>
+
+  <sub>Designed and developed with a focus on practical software engineering.</sub>
+
+</div>
