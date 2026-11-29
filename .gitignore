@@ -34,3 +34,4 @@ build/
 .env
 target/
 *.pem
+src/main/resources/application-dev.properties
